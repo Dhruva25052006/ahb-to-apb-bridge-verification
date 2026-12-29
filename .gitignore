@@ -1,0 +1,25 @@
+# Simulation outputs
+*.vcd
+*.fsdb
+*.wlf
+*.trn
+*.shm
+*.log
+
+# Cadence generated files
+INCA_libs/
+worklib/
+*.dsn
+
+# Vivado generated files
+*.jou
+*.str
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+
+# Temporary files
+*.tmp
+*.bak
+*~
