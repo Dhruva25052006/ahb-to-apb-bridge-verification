@@ -46,3 +46,28 @@ To be updated.
 ## Author
 
 Dhruva Kurudagi
+## Verification Highlights
+
+- Layered SystemVerilog testbench architecture.
+- Transaction generation using constrained random stimulus.
+- AHB and APB protocol monitoring.
+- Scoreboard-based transaction checking.
+- SystemVerilog Assertions (SVA).
+- Functional coverage analysis.
+- Simulation performed using Cadence NC-Verilog.
+
+## Synthesis and PPA
+
+Synthesis and PPA reports are available in:
+
+`results/reports/`
+
+See [PPA Summary](results/reports/ppa_summary.md).
+
+## Project Documentation
+
+- [Architecture](docs/architecture.md)
+- [Verification Plan](docs/verification_plan.md)
+- [Test Scenarios](docs/test_scenarios.md)
+- [Architecture Diagram](docs/ahb_apb_architecture.mmd)
+- [Simulation Results](results/test_results.md)
