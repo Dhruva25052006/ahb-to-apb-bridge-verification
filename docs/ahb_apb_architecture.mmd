@@ -1,0 +1,18 @@
+flowchart LR
+    A[AHB Master] --> B[AHB Interface]
+    B --> C[AHB to APB Bridge]
+    C --> D[APB Interface]
+    D --> E[APB Slave Model]
+
+    F[Layered Testbench] --> G[Generator]
+    G --> H[Driver]
+    H --> B
+
+    B --> I[AHB Monitor]
+    D --> J[APB Monitor]
+
+    I --> K[Scoreboard]
+    J --> K
+
+    L[SVA Assertions] --> C
+    M[Functional Coverage] --> K
